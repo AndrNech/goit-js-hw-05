@@ -1,3 +1,3 @@
-# goit-js-hw-02
+# goit-js-hw-05
 
-JS home work #2
+JS home work #5
